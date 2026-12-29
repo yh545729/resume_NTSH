@@ -2,55 +2,55 @@
 <html lang="zh-TW">
 
 <head>
-    <meta charset="UTF-8">
-    <title>中韓中日翻譯</title>
+<meta charset="UTF-8">
+<title>中韓中日翻譯</title>
 </head>
 
 <body>
 
-    <h1>中韓中日翻譯系統</h1>
+<h1>中韓中日翻譯系統</h1>
 
-    <form method="POST" action="/ask">
+<form method="POST" action="/ask">
 
-        <!-- 選擇翻譯語言 -->
-        <label>選擇語言：</label>
+<!-- 選擇翻譯語言 -->
+<label>選擇語言：</label>
 
-        <select name="language">
+<select name="language">
 
-            <option value="ko" {% if language == 'ko' %}selected{% endif %}>韓文</option>
+<option value="ko">韓文</option>
 
-            <option value="jp" {% if language == 'jp' %}selected{% endif %}>日文</option>
+<option value="jp">日文</option>
 
-        </select>
+</select>
 
-        <br><br>
+<br><br>
 
-        <!-- 輸入中文 -->
-        <label>請輸入中文：</label>
+<!-- 輸入中文 -->
+<label>請輸入中文：</label>
 
-        <input type="text"
-               name="question"
-               value="{{ question }}"
-               required>
+<input type="text"
+name="question"
+value="{{ question }}"
+required>
 
-        <br><br>
+<br><br>
 
-        <button type="submit">
-            翻譯
-        </button>
+<button type="submit">
+翻譯
+</button>
 
-    </form>
+</form>
 
 
-    {% if answer %}
+{% if answer %}
 
-        <h2>翻譯結果</h2>
+<h2>翻譯結果</h2>
 
-        <p>中文：{{ question }}</p>
+<p>中文：{{ question }}</p>
 
-        <p>翻譯：{{ answer }}</p>
+<p>翻譯：{{ answer }}</p>
 
-    {% endif %}
+{% endif %}
 
 </body>
 
